@@ -3,7 +3,6 @@
 ### Software Projects
 - ♟️ [blunderbase](https://github.com/philphilphil/blunderbase) - Awesome personal chess database
 - 🃏 [Battlegrid](https://github.com/philphilphil/BattleGrid) - Multi-panel reference board for tabletop (and other) games
-- 🎻 [Leporello](https://github.com/philphilphil/leporello-mcp) -  Remote MCP server for Opera & Classical Music Event Schedules 
 
 ### Obsidian Plugins
 - ∧ [obsidian-standardform](https://github.com/philphilphil/obsidian-standardform) - Transforms Standard Form logical syntax into clean tables.
@@ -18,6 +17,7 @@
 <details>
 <summary>Older abandoned projects</summary>
   
+- 🎻 [Leporello](https://github.com/philphilphil/leporello-mcp) -  Remote MCP server for Opera & Classical Music Event Schedules 
 - ♟️ [Spot](https://github.com/philphilphil/Spot) - (very bad) chess engine for fun.
 - [md-todo-rs](https://github.com/philphilphil/md-todo-rs) - Rust library to gather todos in markdown files.
 - 📰 [RSS2Pushover](http://github.com/philphilphil/RSS2Pushover) - Small app which reads an RSS feed and sents new entries to Pushover.
